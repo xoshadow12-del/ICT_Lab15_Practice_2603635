@@ -1,0 +1,1 @@
+# Before git add: mypage.html was untracked. After git add: it is staged and ready to commit.
